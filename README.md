@@ -1,7 +1,24 @@
+<a id="readme-top"></a>
+## gstack
+
+This repository contains my personal collection of agent skills, including original work and my own takes on popular skills. It's a place to explore, organize, and share practical tools and workflows that boost developer productivity and make everyday engineering tasks simpler.
+
+The goal is to learn from existing ones while adding my own ideas and improvements.
+
 <div align="center">
 
-[References](#references)
+[Install](#install) | [Acknowledgments](#acknowledgments) | [License](#license)
 
 </div>
 
-## References
+## Install
+
+## Acknowledgments
+
+Lauren Tan ([**@poteto**](https://github.com/poteto)), Andrej Karpathy ([**@karpathy**](https://github.com/karpathy))
+
+## License
+
+Distributed under the MIT License. See `LICENSE` for more information.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
