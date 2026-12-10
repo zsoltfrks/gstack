@@ -1,2 +1,7 @@
-# zstack
-A collection of agentic skills I use.
+<div align="center">
+
+[References](#references)
+
+</div>
+
+## References
