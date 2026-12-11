@@ -15,7 +15,7 @@ The goal is to learn from existing ones while adding my own ideas and improvemen
 
 ## Acknowledgments
 
-Lauren Tan ([**@poteto**](https://github.com/poteto)), Andrej Karpathy ([**@karpathy**](https://github.com/karpathy))
+Lauren Tan ([**@poteto**](https://github.com/poteto)), Andrej Karpathy ([**@karpathy**](https://github.com/karpathy)), Matt Pocock ([@mattpocock](https://github.com/mattpocock))
 
 ## License
 
